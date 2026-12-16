@@ -262,12 +262,4 @@ Analysez la branche `complementary-tests` séparément. Un inventaire du code so
 | CT17 | SHA-256 par défaut. Définissez `CT17_WIDE=1` pour sélectionner SHA-512. Les deux chemins existent dans le code source. |
 | CT18 | SHA-256 encapsulé dans une fonction applicative. |
 
-### Interpréter un inventaire
 
-1. **Consignez le contexte du scan.** Notez le dépôt, le commit, le niveau, les réglages de l’analyse et l’inclusion éventuelle des dépendances et des sources natives.
-2. **Conservez la valeur d’origine.** Regroupez les alias dont l’équivalence est établie, comme `prime256v1`, `secp256r1` et P-256. Distinguez la variante exacte, la famille seule, les paramètres incomplets, les paramètres incorrects et les absences de détection.
-3. **Vérifiez chaque paramètre.** Pour A002, `AES` indique la famille, `AES-GCM` précise le mode et `AES-256-GCM` identifie la variante. Vérifiez séparément les longueurs du nonce et de l’étiquette d’authentification. Pour A029, la seule mention de `ML-KEM` ne précise pas le jeu de paramètres.
-4. **Tenez compte de la précision des résultats.** Attribuez une détection à un cas uniquement si les emplacements dans le code ou des éléments équivalents le permettent. Une entrée dédupliquée ne prouve pas que toutes les occurrences ont été trouvées. Si l’information manque, classez la mesure comme **non évaluable**. Excluez du dénominateur les exécutions invalides et les cas non évaluables pour la mesure considérée.
-5. **Distinguez les types de résultats.** Séparez les dépendances, les primitives auxiliaires, les appels possibles, les appels réellement exécutés et les mentions textuelles. Comparez CT10 et CT11 avant de conclure que l’outil a reconnu une hybridation.
-
-Ces tableaux décrivent les résultats attendus. Seuls des scans externes permettent de mesurer les taux de détection réels.
