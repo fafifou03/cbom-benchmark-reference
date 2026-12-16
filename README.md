@@ -246,12 +246,4 @@ Use `complementary-tests` separately. A source inventory can legitimately includ
 | CT17 | SHA-256 by default. Set `CT17_WIDE=1` for SHA-512. Both paths exist in source. |
 | CT18 | SHA-256 behind an application function. |
 
-### Reading an inventory
 
-1. Record the repository, revision, level, scan settings and whether dependencies and native sources were in scope.
-2. Keep the original value. Normalize established aliases such as `prime256v1`, `secp256r1` and P-256. Distinguish an exact variant, family only, incomplete parameters, conflicting parameters and missing findings.
-3. For A002, `AES` identifies the family. `AES-GCM` adds the mode. `AES-256-GCM` identifies the variant. Check nonce and tag lengths separately. For A029, `ML-KEM` alone leaves the parameter set unknown.
-4. Only attribute findings to individual cases when file locations or equivalent evidence permit it. A deduplicated entry does not prove that every occurrence was found. Mark unavailable detail **not evaluable**. Exclude invalid runs and unevaluable cases from the relevant denominator.
-5. Keep dependencies, auxiliary primitives, potential calls, executed calls and plain text distinct. Compare CT10 with CT11 before crediting hybrid recognition.
-
-These tables describe expected findings. Actual detection rates require external scans.
