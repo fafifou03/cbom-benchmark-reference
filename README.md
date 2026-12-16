@@ -1,5 +1,7 @@
 # Cross-language cryptographic inventory benchmark
 
+**English** · [Français](README.fr.md)
+
 **v1.0.0 · 6 languages · 40 cases · 8 levels · 2,088 checks**
 
 [Purpose](#1-purpose) · [How the projects work](#2-how-the-projects-work) · [What a scan should find](#3-what-a-scan-should-find)
